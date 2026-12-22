@@ -1,7 +1,7 @@
 <script>
     import { onMount } from "svelte";
     import { findCurrentEntry } from "../utils/timeUtils.js"; // ✅ Holt den aktuellen Hafen korrekt
-    import { getDailyMessage } from "$lib/openai.js";
+    import { getDailyMessage } from "#lib/openai.js";
     import { writable } from "svelte/store";
     import { data } from "../data/routeData.js";
 
