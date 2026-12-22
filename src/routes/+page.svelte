@@ -1,10 +1,10 @@
 <script>
-    import Card from "$lib/Card.svelte";
-    import Timecard from "$lib/Timecard.svelte";
-    import Nav from "$lib/Nav.svelte";
+    import Card from "#lib/Card.svelte";
+    import Timecard from "#lib/Timecard.svelte";
+    import Nav from "#lib/Nav.svelte";
     import Globe from "../lib/Globe.svelte";
-    import Cocktail from "$lib/Cocktail.svelte";
-    import DailyMessage from "$lib/DailyMessage.svelte";
+    import Cocktail from "#lib/Cocktail.svelte";
+    import DailyMessage from "#lib/DailyMessage.svelte";
   </script>
   
   <main>

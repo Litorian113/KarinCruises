@@ -12,19 +12,19 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json --watch"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-auto": "^4.0.0",
-		"@sveltejs/kit": "^2.16.0",
-		"@sveltejs/vite-plugin-svelte": "^5.0.0",
-		"svelte": "^5.0.0",
-		"svelte-check": "^4.0.0",
-		"typescript": "^5.0.0",
-		"vite": "^6.0.0"
+		"@sveltejs/adapter-auto": "^10.0.0",
+		"@sveltejs/kit": "^3.0.0",
+		"@sveltejs/vite-plugin-svelte": "^7.0.0",
+		"svelte": "^5.57.2",
+		"svelte-check": "^4.7.5",
+		"typescript": "^6.0.0",
+		"vite": "^8.4.0"
 	},
 	"dependencies": {
 		"@react-three/drei": "^9.121.5",
 		"@react-three/fiber": "^8.17.14",
-		"@sveltejs/adapter-node": "^5.2.12",
-		"@sveltejs/adapter-static": "^3.0.8",
+		"@sveltejs/adapter-node": "^6.0.0",
+		"@sveltejs/adapter-static": "^4.0.0",
 		"d3": "^7.9.0",
 		"d3-array": "^3.2.4",
 		"d3-fetch": "^3.0.1",
@@ -35,7 +35,11 @@
 		"three": "^0.173.0",
 		"three-geojson-loader": "^1.0.0"
 	},
-	"overrides": {
-		"cookie": "^0.7.0"
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"engines": {
+		"node": ">=22.17"
 	}
 }
